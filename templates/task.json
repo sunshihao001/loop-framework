@@ -1,0 +1,58 @@
+{
+  "//": "Instance 配置模板 — 每个 task 必须显式选择 Framework/Pattern/Axes",
+  "task_name": "",
+  "created": "",
+  "status": "pending",
+
+  "frameworks": {
+    "trellis": true,
+    "hermes": false,
+    "decapod": false,
+    "codex": false,
+    "dbskill": false,
+    "science_superpowers": false,
+    "//": "至少选 trellis，代码修改必须选 decapod"
+  },
+
+  "patterns": {
+    "plan_act_verify": true,
+    "state_outside_context": true,
+    "clean_context_continuation": false,
+    "loop_engineering": false,
+    "decapod_governance_loop": false,
+    "preregister_verify": false,
+    "learning_closed_loop": false,
+    "planner_evaluator_split": false,
+    "progressive_disclosure": true,
+    "approval_checkpoints": false
+  },
+
+  "design_axes": {
+    "topology": "single",
+    "coordination": "orchestration",
+    "session_span": "single-session",
+    "control_loop": "Plan-Execute",
+    "autonomy": "approval-required",
+    "execution_isolation": "none",
+    "memory": "long-term",
+    "verification": "computational",
+    "compaction": "sliding-window",
+    "tool_type": "env"
+  },
+
+  "boundaries": {
+    "paper_only": false,
+    "no_auto_trading": false,
+    "no_live_money": false,
+    "other": []
+  },
+
+  "gates": {
+    "file_integrity": "hermes_read_back",
+    "pattern_compliance": "hermes_verify",
+    "boundary_compliance": "hermes_boundary_detect",
+    "code_validation": "decapod_validate",
+    "learning_writeback": "hermes",
+    "user_approval": "hermes_cron_deliver"
+  }
+}
